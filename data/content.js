@@ -54,7 +54,7 @@ window.SITE_CONTENT = {
         ],
         en: [
           'Hi, I am Lingfeng (Tim) Zhao.',
-          'I am currently a quantitative researcher at <span class="hl">Shanghai Zen Dragon Asset Management</span>.',
+          'I am currently a Quant Researcher at <span class="hl">Shanghai Zen Dragon Asset Management</span>.',
           'Previously, I graduated from the <a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a> with degrees in Computer Science &amp; Statistics and in Mathematics, and then from <a class="hl" href="https://www.columbia.edu" target="_blank" rel="noopener">Columbia University</a> with a master\'s in Operations Research.',
           'My professional interest lies in modeling data with an inherently low signal-to-noise ratio, and in building complex systems to observe the market. As an undergraduate, I took part in research on model selection in reinforcement learning.',
           'Outside of work, I enjoy technology, photography, and traveling.'
@@ -80,7 +80,7 @@ window.SITE_CONTENT = {
         { head: { zh: '工作与研究经历', en: 'Professional Experiences' }, items: [
           { what: {
               zh: '<span class="hl">上海禅龙资产</span>，量化研究员',
-              en: '<span class="hl">Shanghai Zen Dragon Asset Management</span>, Quantitative Researcher' },
+              en: '<span class="hl">Shanghai Zen Dragon Asset Management</span>, Quant Researcher' },
             when: { zh: '2025 — 至今', en: '2025 — now' } },
           { what: {
               zh: '<a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">伊利诺伊大学厄巴纳-香槟分校</a>，强化学习研究（导师：Nan Jiang 教授）',
