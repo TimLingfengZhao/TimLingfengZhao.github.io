@@ -187,7 +187,7 @@ window.SITE_CONTENT = {
     contact: {
       nav: { zh: '联系', en: 'Contact' }, title: 'Contact', titleCn: '联系',
       line: { zh: '欢迎联系我探讨量化 / 摄影 / 动漫 / Anything，或者闲聊。', en: 'Feel free to reach out about quant, photography, anime, anything, or just to chat.' },
-      base: { zh: 'Base 上海，欢迎世界各地的机会。', en: 'Based in Shanghai. Open to opportunities around the world.' },
+      base: { zh: '欢迎世界各地的机会。', en: 'Open to opportunities around the world.' },
       background: 'lakeside-wind',
       links: [
         { kind: 'Email', label: 'zhaolingfeng007@gmail.com', href: 'mailto:zhaolingfeng007@gmail.com' },
