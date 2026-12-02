@@ -143,7 +143,7 @@ window.SITE_CONTENT = {
       nav: { zh: '音乐', en: 'Music' }, title: 'Musics', titleCn: '音乐',
       sub: { zh: '感受在梦中', en: 'Feel it, dream time' },
       /* 说明下面的一行小字：英文花体，中文行书 */
-      subFancy: { zh: '我喜欢和我相似的人', en: 'I like people who are like me' },
+      subFancy: { zh: '喜欢和我相似的人', en: 'Drawn to kindred spirits.' },
       /* 每首歌的写法：
        *   note      你对这首歌的一句话描述（可以写成 { zh, en }）。想换行就写 \n。留空时显示占位提示。
        *   itunesId  Apple Music 上的歌曲编号，页面会用它自动取封面、专辑名和 30 秒官方试听
