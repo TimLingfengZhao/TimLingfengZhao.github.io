@@ -1,0 +1,48 @@
+/* ========== Hero ========== */
+.hero { position: relative; height: 100vh; min-height: 560px; overflow: hidden; display: grid; place-items: center; }
+.hero__slides, .hero__slide, .hero__veil { position: absolute; inset: 0; }
+.hero__slide {
+  background: center / cover no-repeat; opacity: 0; transform: scale(1.08);
+  transition: opacity 2.2s var(--ease), transform 9s linear;
+}
+.hero__slide.is-active { opacity: 1; transform: scale(1); }
+.hero__veil {
+  background:
+    radial-gradient(ellipse at center, rgba(0,0,0,.15) 0%, rgba(0,0,0,.55) 75%),
+    linear-gradient(to bottom, rgba(0,0,0,.45), rgba(0,0,0,.1) 40%, rgba(11,11,12,1) 100%);
+}
+.hero__content { position: relative; text-align: center; padding: 0 6vw; }
+.hero__eyebrow { font-size: 12px; letter-spacing: .45em; text-transform: uppercase; color: var(--accent); margin: 0 0 22px; }
+.hero__name {                       /* 英文名：花体 */
+  font: 400 clamp(50px, 8.6vw, 124px)/1.15 var(--script); letter-spacing: 0; margin: 0;
+  text-shadow: 0 2px 30px rgba(0,0,0,.45);
+}
+.hero__cn {                         /* 中文名：行书 */
+  font: 400 clamp(34px, 4.2vw, 58px)/1 var(--xingshu); letter-spacing: .35em; margin: 14px 0 0;
+  color: rgba(255,255,255,.9); padding-left: .35em; text-shadow: 0 2px 20px rgba(0,0,0,.5);
+}
+.hero__motto { min-height: 1.8em; margin: 38px 0 0; color: rgba(255,255,255,.78); text-shadow: 0 1px 14px rgba(0,0,0,.6); }
+.hero__motto--zh { font: 400 clamp(22px, 2.3vw, 30px)/1.8 var(--xingshu); letter-spacing: .14em; }
+.hero__motto--en { font: italic 400 clamp(17px, 1.7vw, 22px)/1.8 var(--serif); letter-spacing: .03em; }
+.hero__motto::after { content: "|"; margin-left: 2px; color: var(--accent); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+.hero__down {
+  position: absolute; bottom: 44px; left: 50%; translate: -50% 0;
+  width: 48px; height: 48px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%;
+  display: grid; place-items: center; transition: border-color .3s, background .3s;
+  animation: float 2.4s ease-in-out infinite;
+}
+.hero__down svg { width: 20px; fill: none; stroke: #fff; stroke-width: 1.4; }
+.hero__down:hover { border-color: var(--accent); background: rgba(214,173,106,.12); }
+@keyframes float { 50% { transform: translateY(8px); } }
+.hero__meta {
+  position: absolute; bottom: 30px; right: 5vw; left: 5vw; display: flex; justify-content: space-between; align-items: center;
+  font-size: 11px; letter-spacing: .18em; color: rgba(255,255,255,.55); pointer-events: none;
+}
+.hero__caption { transition: opacity .6s; }
+.hero__dots { display: flex; gap: 10px; pointer-events: auto; }
+.hero__dots button { width: 22px; height: 2px; padding: 0; border: 0; background: rgba(255,255,255,.28); cursor: pointer; transition: background .3s, width .4s var(--ease); }
+.hero__dots button.is-active { background: var(--accent); width: 40px; }
+
+@media (max-width: 900px) { .hero__meta .hero__caption { display: none; } }

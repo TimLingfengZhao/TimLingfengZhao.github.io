@@ -1,0 +1,13 @@
+/* Contact */
+.section--contact { overflow: hidden; text-align: center; }
+.section--contact::before { content: ""; position: absolute; inset: 0; background: linear-gradient(var(--bg), transparent 30%, transparent 70%, var(--bg)); z-index: 1; }
+.section--contact .section__title { justify-content: center; }
+.section--contact .section__title, .contact__line, .contact__links { position: relative; z-index: 2; }
+.contact__bg { position: absolute; inset: 0; background: center / cover; opacity: .28; filter: grayscale(.3); }
+.contact__line { font: 400 18px/1.8 var(--serif-cn); margin: 0 0 44px; }
+.contact__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px 56px; }
+.contact__links a { display: flex; flex-direction: column; gap: 8px; align-items: center; }
+.contact__links small { font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--accent); }
+.contact__links span { font: 400 19px/1.4 var(--sans); font-variant-numeric: lining-nums; letter-spacing: .04em; padding-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,.25); transition: .3s; }
+.contact__links a:hover span { color: var(--accent); border-color: var(--accent); }
+.contact__links a.ph-link span { color: var(--muted); }

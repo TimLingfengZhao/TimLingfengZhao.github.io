@@ -1,0 +1,15 @@
+/* Curriculum Vitae */
+.cv { border-top: 1px solid var(--line); }
+.cv__group { display: grid; grid-template-columns: 240px 1fr; gap: 30px; padding: 34px 0; border-bottom: 1px solid var(--line); }
+.cv__head { font: 400 13px/1.8 var(--sans); letter-spacing: .26em; text-transform: uppercase; color: var(--accent); margin: 4px 0 0; }
+.cv__list { list-style: none; margin: 0; padding: 0; }
+.cv__list li { display: flex; justify-content: space-between; align-items: baseline; gap: 30px; padding: 7px 0; }
+.cv__what { font-size: 18px; line-height: 1.7; color: rgba(236,235,231,.9); }
+.cv__what em { color: #fff; }
+.cv__when { font-size: 15px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 900px) {
+  .cv__group { grid-template-columns: 1fr; gap: 12px; padding: 26px 0; }
+  .cv__list li { flex-direction: column; gap: 0; padding: 9px 0; }
+  .cv__what { font-size: 17px; }
+}

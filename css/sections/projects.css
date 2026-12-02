@@ -1,0 +1,19 @@
+/* Projects */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card {
+  position: relative; padding: 36px 32px 44px; border: 1px solid var(--line); background: rgba(255,255,255,.015);
+  transition: transform .5s var(--ease), border-color .4s, background .4s; overflow: hidden;
+}
+.card::before {
+  content: ""; position: absolute; inset: 0; background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 0%), rgba(214,173,106,.14), transparent 60%);
+  opacity: 0; transition: opacity .4s;
+}
+.card:hover { transform: translateY(-6px); border-color: rgba(214,173,106,.4); }
+.card:hover::before { opacity: 1; }
+.card h3 { font: 500 26px/1.2 var(--serif); margin: 16px 0 12px; }
+.card p { margin: 0; font-size: 14px; }
+.card__lang { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); }
+.card__arrow { position: absolute; right: 26px; top: 28px; font-size: 18px; color: var(--muted); transition: transform .4s var(--ease), color .3s; }
+.card:hover .card__arrow { transform: translate(4px, -4px); color: var(--accent); }
+
+@media (max-width: 900px) { .cards { grid-template-columns: 1fr; } }

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>赵凌峰 · Lingfeng (Tim) Zhao</title>
+  <meta name="description" content="Lingfeng (Tim) Zhao — quantitative research, computer science, music & photography.">
+  <!-- 字体随网站一起托管（assets/fonts/），由 tools/fetch-fonts.py 生成；英文正文用系统自带的 Times New Roman -->
+  <link rel="preload" href="assets/fonts/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/zhi-mang-xing.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+
+  <!-- 样式：base 是全站通用，下面每个板块一个文件 -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections/hero.css">
+  <link rel="stylesheet" href="css/sections/about.css">
+  <link rel="stylesheet" href="css/sections/cv.css">
+  <link rel="stylesheet" href="css/sections/projects.css">
+  <link rel="stylesheet" href="css/sections/quant.css">
+  <link rel="stylesheet" href="css/sections/music.css">
+  <link rel="stylesheet" href="css/sections/photography.css">
+  <link rel="stylesheet" href="css/sections/contact.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <a class="nav__brand" id="brand" href="#top">TZ<span>.</span></a>
+    <div class="nav__right">
+      <ul class="nav__links" id="navLinks"><!-- 由 js/core.js 按 content.js 的 order 生成 --></ul>
+      <button class="nav__lang" id="langToggle">EN</button>
+      <button class="nav__toggle" id="navToggle" aria-label="菜单"><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <header class="hero" id="top"><!-- js/sections/hero.js --></header>
+
+  <main id="app"><!-- 各板块由 js/sections/*.js 渲染 --></main>
+
+  <footer class="footer">
+    <span id="footerName"></span>
+    <span id="footerNote"></span>
+  </footer>
+
+  <!-- 内容 → 核心 → 各板块 → 启动 -->
+  <script src="data/content.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/sections/hero.js"></script>
+  <script src="js/sections/about.js"></script>
+  <script src="js/sections/cv.js"></script>
+  <script src="js/sections/projects.js"></script>
+  <script src="js/sections/quant.js"></script>
+  <script src="js/sections/music.js"></script>
+  <script src="js/sections/photography.js"></script>
+  <script src="js/sections/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
