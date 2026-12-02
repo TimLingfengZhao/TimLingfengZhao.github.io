@@ -146,7 +146,7 @@ window.SITE_CONTENT = {
       nav: { zh: '音乐', en: 'Music' }, title: 'Musics', titleCn: '音乐',
       sub: { zh: '感受在梦中', en: 'Feel it, dream time' },
       /* 说明下面的一行小字：英文花体，中文行书 */
-      subFancy: { zh: '喜欢和我相似的人', en: 'Drawn to kindred spirits.' },
+      subFancy: { zh: '喜欢相似的人', en: 'Drawn to kindred spirits.' },
       /* 每首歌的写法：
        *   note      你对这首歌的一句话描述（可以写成 { zh, en }）。想换行就写 \n。留空时显示占位提示。
        *   itunesId  Apple Music 上的歌曲编号，页面会用它自动取封面、专辑名和 30 秒官方试听
@@ -155,9 +155,9 @@ window.SITE_CONTENT = {
       notePlaceholder: { zh: '（这里放你对这首歌的一句话）', en: '(your one-line note for this song goes here)' },
       tracks: [
         { title: 'Hotel California', artist: 'Joji', itunesId: 1868663870, note: '沉溺在爱的梦里，海底' },
-        { title: 'Here With Me', artist: 'd4vd', itunesId: 1842475577, note: '难受就流泪吧，(遗憾) 不要憋在心里' },
-        { title: '总有一天你会出现在我身边', artist: '棱镜乐队', itunesId: 1761961240, note: '对的人会在未来等着你哦\n或许? 继续向前走吧' },
-        { title: '我们想去的地方', artist: '白色海岸', itunesId: 1738194433, note: '一起看日落 看夜里的星月 看世界崩坏\n不用怕 我还在呢' },
+        { title: 'Here With Me', artist: 'd4vd', itunesId: 1842475577, note: '难受就流泪吧，遗憾 不要憋在心里' },
+        { title: '总有一天你会出现在我身边', artist: '棱镜乐队', itunesId: 1761961240, note: '喜欢的人会一直喜欢\n对的人一定会相遇 相拥' },
+        { title: '我们想去的地方', artist: '白色海岸', itunesId: 1738194433, note: '一起看日落 看夜里的星月 看世界崩坏' },
         { title: '喜相逢', artist: 'deca joins', itunesId: 1882286630, note: '结束咯 悲伤吗 感受吧' }
       ],
       previewNote: { zh: '30 秒官方试听', en: '30-second official preview' },
@@ -167,7 +167,7 @@ window.SITE_CONTENT = {
 
     photography: {
       nav: { zh: '摄影', en: 'Photography' }, title: 'Photography', titleCn: '摄影',
-      sub: { zh: '喜欢暗调的照片。让我浸泡在蓝调里吧。<br>黄石，2026 年秋。点击查看大图。', en: 'I love dark-toned photos. Let me soak in the blues.<br>Yellowstone, Autumn 2026. Click to enlarge.' },
+      sub: { zh: '喜欢暗调的照片', en: 'I love dark-toned photos' },
       /* 加照片：把大图放进 assets/img/full/，缩略图放进 assets/img/thumb/，文件名相同，然后在这里加一行 */
       photos: [
         { file: 'dusk-reflection', title: '呐呐呐' },
