@@ -70,7 +70,10 @@ window.SITE_CONTENT = {
           'Outside of work, I enjoy technology, photography, and traveling.'
         ]
       },
-      portrait: { src: 'assets/img/portrait.jpg', caption: '' }
+      portrait: { src: 'assets/img/portrait.jpg', caption: '' },
+      /* 简历链接：中文页面打开中文简历，英文页面打开英文简历。写成 resume: null 就不显示。 */
+      resume: { label: { zh: '查看简历 (PDF) ↗', en: 'View Résumé (PDF) ↗' },
+                href: { zh: 'assets/Resume_LingfengZhao_CN.pdf', en: 'assets/Resume_LingfengZhao_EN.pdf' } }
     },
 
     cv: {

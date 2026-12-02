@@ -2,6 +2,7 @@
 .about { display: grid; grid-template-columns: 1.7fr 1fr; gap: clamp(40px, 7vw, 100px); align-items: center; }
 .about__text p { margin: 0 0 1.25em; font-size: 18px; line-height: 1.85; color: rgba(236,235,231,.86); }
 .about__text p.lead { font-size: 24px; color: #fff; }
+.about__cv { margin-top: 18px; }
 .about__photo { margin: 0; position: relative; }
 .about__photo img { aspect-ratio: 4/5; object-fit: cover; object-position: center top; width: 100%; border-radius: 6px; filter: brightness(.9) saturate(.92); transition: filter .8s, transform .8s var(--ease); }
 .about__photo:hover img { filter: none; transform: scale(1.02); }
