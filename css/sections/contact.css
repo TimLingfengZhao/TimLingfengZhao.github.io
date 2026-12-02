@@ -4,7 +4,8 @@
 .section--contact .section__title { justify-content: center; }
 .section--contact .section__title, .contact__line, .contact__links { position: relative; z-index: 2; }
 .contact__bg { position: absolute; inset: 0; background: center / cover; opacity: .28; filter: grayscale(.3); }
-.contact__line { font: 400 18px/1.8 var(--serif-cn); margin: 0 0 44px; }
+.contact__line { font: 400 19px/1.8 var(--serif-cn); margin: 0 0 6px; color: rgba(236,235,231,.9); }
+.contact__base { position: relative; z-index: 2; margin: 0 0 46px; font-size: 16px; font-style: italic; color: var(--muted); letter-spacing: .03em; }
 .contact__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px 56px; }
 .contact__links a { display: flex; flex-direction: column; gap: 8px; align-items: center; }
 .contact__links small { font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--accent); }

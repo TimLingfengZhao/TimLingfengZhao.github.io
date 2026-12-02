@@ -6,11 +6,11 @@
   --muted: #9b9890;
   --line: rgba(255, 255, 255, .09);
   --accent: #d6ad6a;           /* 取自黄石黄昏的暖金色 */
-  /* 英文一律 Times New Roman，中文落到宋体类字体；首屏的花体和行书单独定义 */
+  /* 英文一律 Times New Roman，中文落到宋体类字体；首屏中文名用楷体，座右铭和小标题用行书 */
   --serif: "Times New Roman", Times, "Noto Serif SC", "Songti SC", "SimSun", serif;
   --serif-cn: var(--serif);
   --sans: var(--serif);
-  --script: "Pinyon Script", "Snell Roundhand", "Edwardian Script ITC", cursive;
+  --kai: "LXGW WenKai TC", "KaiTi", "STKaiti", "Kaiti SC", "楷体", serif;
   --xingshu: "Zhi Mang Xing", "STXingkai", "Xingkai SC", "华文行楷", "KaiTi", cursive;
   --ease: cubic-bezier(.22, .61, .36, 1);
 }

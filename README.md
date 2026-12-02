@@ -25,7 +25,7 @@ assets/img/thumb/       缩略图（照片墙）
 - **加照片**：大图放 `assets/img/full/`，同名缩略图放 `assets/img/thumb/`，在 `photography.photos` 里加一行。首屏背景在 `hero.slides` 里改。
 - **音乐**：改 `music.tracks`。每首歌的 `note` 是你自己的一句话描述，留空时页面显示占位提示。
 - **Quant**：现在 `quant.comingSoon` 是 `true`，只显示“敬请期待”。改成 `false` 并把回测数据填进 `quant.chart.series`，就会显示指标卡片、净值曲线和策略列表。
-- **字体**：英文正文是 Times New Roman，首屏英文名是花体 Pinyon Script，中文名和座右铭是行书 Zhi Mang Xing。字体文件放在 `assets/fonts/`，随网站一起托管，只包含网站里出现过的字。改了中文内容后运行一次 `python3 tools/fetch-fonts.py` 重新生成（需要能访问 Google Fonts）；不运行也不会坏，新出现的字会用系统字体显示。
+- **字体**：英文正文是 Times New Roman，首屏中文名是楷体（霞鹜文楷），座右铭和各板块的中文小标题是行书 Zhi Mang Xing。字体文件放在 `assets/fonts/`，随网站一起托管，只包含网站里出现过的字。改了中文内容后运行一次 `python3 tools/fetch-fonts.py` 重新生成（需要能访问 Google Fonts）；不运行也不会坏，新出现的字会用系统字体显示。
 
 ## 新增一个板块
 
