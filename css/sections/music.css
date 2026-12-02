@@ -31,7 +31,7 @@
 .music__now-k { font-size: 12px; letter-spacing: .3em; color: var(--accent); }
 .music__now-t { font: 400 26px/1.3 var(--serif-cn); color: #fff; }
 .music__now-a { font-size: 14px; color: var(--muted); }
-.music__quote { margin: 16px auto 0; max-width: 320px; min-height: 1.6em; font: 400 22px/1.6 var(--xingshu); letter-spacing: .08em; color: rgba(236,235,231,.9); }
+.music__quote { margin: 16px auto 0; max-width: 340px; min-height: 1.6em; font: 400 26px/1.55 var(--xingshu-thin); letter-spacing: .06em; color: rgba(236,235,231,.9); }
 .music__bar { width: min(260px, 80%); height: 1px; margin: 22px auto 0; background: rgba(255,255,255,.14); }
 .music__bar i { display: block; height: 1px; width: 0; background: var(--accent); transition: width .25s linear; }
 .music__note { margin: 14px 0 0; min-height: 1.6em; font-size: 13px; letter-spacing: .06em; color: var(--muted); }
@@ -51,8 +51,8 @@
 .track__main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .track__main b { font-weight: 400; font-size: 19px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .track__main em { font-style: normal; font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.track__note { margin-top: 4px; font-size: 16px; line-height: 1.6; color: rgba(236,235,231,.82); }
-.track__note--empty { color: rgba(155,152,144,.55); font-style: italic; font-size: 14px; }
+.track__note { margin-top: 6px; font: 400 23px/1.5 var(--xingshu-thin); letter-spacing: .04em; color: rgba(236,235,231,.86); }   /* 每首歌下面的那句话：细笔画行书 */
+.track__note--empty { color: rgba(155,152,144,.55); font: italic 400 14px/1.6 var(--serif); letter-spacing: 0; }
 .track__state { position: relative; width: 22px; height: 16px; }
 .track__play { position: absolute; inset: 0; font-size: 11px; line-height: 16px; color: var(--muted); opacity: 0; transition: opacity .3s, color .3s; }
 .track:hover .track__play, .track.is-active .track__play { opacity: 1; }

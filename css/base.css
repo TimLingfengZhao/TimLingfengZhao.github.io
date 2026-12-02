@@ -12,6 +12,7 @@
   --sans: var(--serif);
   --kai: "LXGW WenKai TC", "KaiTi", "STKaiti", "Kaiti SC", "楷体", "Noto Serif SC", serif;
   --xingshu: "Zhi Mang Xing", "STXingkai", "Xingkai SC", "华文行楷", "KaiTi", cursive;
+  --xingshu-thin: "Long Cang", "Zhi Mang Xing", "STXingkai", "Xingkai SC", "华文行楷", "KaiTi", cursive;   /* 细笔画的行书 */
   --fancy: "Pinyon Script", "Zhi Mang Xing", "STXingkai", "Xingkai SC", "华文行楷", "KaiTi", cursive;   /* 英文花体 + 中文行书 */
   --ease: cubic-bezier(.22, .61, .36, 1);
 }
