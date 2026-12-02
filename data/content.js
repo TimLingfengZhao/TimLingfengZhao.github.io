@@ -176,7 +176,7 @@ window.SITE_CONTENT = {
     contact: {
       nav: { zh: '联系', en: 'Contact' }, title: 'Contact', titleCn: '联系',
       line: { zh: '欢迎联系我探讨量化 / 组合管理 / 投资 / 摄影，或者闲聊。', en: 'Feel free to reach out about quant, portfolio management, investing, photography, or just to chat.' },
-      base: { zh: 'Base 上海，在美国和中国都享受着生活。', en: 'Based in Shanghai. Enjoy my life in the United States and China.' },
+      base: { zh: 'Base 上海，欢迎世界各地的机会。', en: 'Based in Shanghai. Open to opportunities around the world.' },
       background: 'lakeside-wind',
       links: [
         { kind: 'Email', label: 'zhaolingfeng007@gmail.com', href: 'mailto:zhaolingfeng007@gmail.com' },
