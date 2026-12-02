@@ -24,7 +24,7 @@ window.SITE_CONTENT = {
   /* 首屏 */
   hero: {
     eyebrow: 'Computer Science · Quant · Photography',
-    motto: { zh: '要在灰暗的世界里温柔的感受哦', en: 'Feel gently, even in a dark world.' },
+    motto: { zh: '嘘 感受世界的温柔', en: 'Shh. Feel the gentleness of the world.' },
     interval: 7000,
     slides: [
       { photo: 'dusk-reflection', caption: '呐呐呐 · Yellowstone' },
