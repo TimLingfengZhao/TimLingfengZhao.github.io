@@ -81,11 +81,11 @@ window.SITE_CONTENT = {
           { what: {
               zh: '运筹学硕士（金融工程方向），<a class="hl" href="https://www.columbia.edu" target="_blank" rel="noopener">哥伦比亚大学</a>',
               en: 'M.S. in Operations Research (Financial Engineering Track), <a class="hl" href="https://www.columbia.edu" target="_blank" rel="noopener">Columbia University</a>' },
-            when: '2025.08 — 2026.12' },
+            when: '2025 — 2026' },
           { what: {
               zh: '计算机科学与统计学学士、数学学士，<a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">伊利诺伊大学厄巴纳-香槟分校</a>',
               en: 'B.S. in Computer Science &amp; Statistics; B.S. in Mathematics, <a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a>' },
-            when: '2025.05' }
+            when: '2021 — 2025' }
         ] },
         { head: { zh: '工作与研究经历', en: 'Professional Experiences' }, items: [
           { what: {
