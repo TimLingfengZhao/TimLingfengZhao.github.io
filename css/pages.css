@@ -1,0 +1,71 @@
+/* 帖子：列表（Quant 板块和帖子页共用）+ 帖子页 */
+
+/* ---------- 列表 ---------- */
+.post-list { border-top: 1px solid var(--line); }
+.post-row {
+  display: grid; grid-template-columns: 112px 1fr auto 18px; gap: 28px; align-items: baseline;
+  padding: 24px 6px; border-bottom: 1px solid var(--line); transition: background .4s, padding .4s var(--ease);
+}
+.post-row:hover { background: rgba(214,173,106,.05); padding-left: 18px; padding-right: 18px; }
+.post-row__date { font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums lining-nums; }
+.post-row__main { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.post-row__main b { font: 400 22px/1.4 var(--serif); color: #fff; transition: color .3s; }
+.post-row:hover .post-row__main b { color: var(--accent); }
+.post-row__sum { font-size: 15px; line-height: 1.7; color: rgba(236,235,231,.68); }
+.post-row__tags { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
+.post-row__go { color: var(--muted); transition: color .3s, transform .4s var(--ease); }
+.post-row:hover .post-row__go { color: var(--accent); transform: translateX(4px); }
+
+/* ---------- 帖子页：打开时隐藏主页 ---------- */
+.page { display: none; }
+body.is-page .hero, body.is-page #app { display: none; }
+body.is-page .page { display: block; min-height: 100vh; padding: 150px 0 120px; animation: page-in .7s var(--ease) both; }
+@keyframes page-in { from { opacity: 0; transform: translateY(16px); } }
+.container--post { width: min(760px, 88vw); }
+
+.page__back { display: inline-block; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); transition: color .3s; }
+.page__back:hover { color: var(--accent); }
+.page__back--end { margin-top: 70px; }
+.page__title { margin-top: 40px; }
+
+.post__meta { margin: 44px 0 14px; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); font-variant-numeric: tabular-nums lining-nums; }
+.post__title { margin: 0 0 54px; padding-bottom: 40px; border-bottom: 1px solid var(--line); font: 400 clamp(30px, 4.2vw, 48px)/1.35 var(--serif); color: #fff; }
+.post__state { color: var(--muted); }
+
+/* ---------- 正文排版 ---------- */
+.post__body { font-size: 18px; line-height: 1.95; color: rgba(236,235,231,.86); overflow-wrap: break-word; }
+.post__body > :first-child { margin-top: 0; }
+.post__body p, .post__body li { color: inherit; }
+.post__body p { margin: 0 0 1.3em; }
+.post__body h1, .post__body h2, .post__body h3, .post__body h4 { font-family: var(--serif); font-weight: 400; color: #fff; line-height: 1.4; }
+.post__body h1, .post__body h2 { font-size: 28px; margin: 2.3em 0 .8em; }
+.post__body h3 { font-size: 22px; margin: 2em 0 .7em; }
+.post__body h4 { font-size: 18px; margin: 1.8em 0 .6em; color: var(--accent); letter-spacing: .06em; }
+.post__body a { color: var(--accent); border-bottom: 1px solid rgba(214,173,106,.4); transition: .3s; }
+.post__body a:hover { color: #f0cf96; border-color: #f0cf96; }
+.post__body strong { font-weight: 700; color: #fff; }
+.post__body ul, .post__body ol { margin: 0 0 1.3em; padding-left: 1.5em; }
+.post__body li { margin: .35em 0; }
+.post__body li::marker { color: var(--accent); }
+.post__body blockquote { margin: 1.7em 0; padding: 2px 0 2px 22px; border-left: 2px solid var(--accent); color: rgba(236,235,231,.66); }
+.post__body blockquote p:last-child { margin-bottom: 0; }
+.post__body hr { border: 0; border-top: 1px solid var(--line); margin: 2.6em 0; }
+.post__body img { max-width: 100%; height: auto; margin: 2em auto; }
+.post__body code { font: 400 .82em/1.6 ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "Courier New", monospace; padding: 2px 6px; border-radius: 3px; background: rgba(255,255,255,.08); }
+.post__body pre { margin: 0 0 1.5em; padding: 18px 20px; overflow-x: auto; background: #131316; border: 1px solid var(--line); line-height: 1.6; }
+.post__body pre code { padding: 0; background: none; font-size: 14px; color: rgba(236,235,231,.9); }
+.post__table { margin: 0 0 1.5em; overflow-x: auto; }
+.post__body table { width: 100%; border-collapse: collapse; font-size: 16px; font-variant-numeric: tabular-nums lining-nums; }
+.post__body th, .post__body td { padding: 10px 16px 10px 0; text-align: left; border-bottom: 1px solid var(--line); }
+.post__body th { font-weight: 400; font-size: 13px; letter-spacing: .14em; color: var(--accent); }
+
+@media (max-width: 900px) {
+  .post-row { grid-template-columns: 1fr auto; gap: 6px 16px; padding: 20px 4px; }
+  .post-row__date { grid-column: 1; grid-row: 1; font-size: 13px; }
+  .post-row__tags { grid-column: 2; grid-row: 1; font-size: 11px; }
+  .post-row__main { grid-column: 1; grid-row: 2; }
+  .post-row__main b { font-size: 20px; }
+  .post-row__go { grid-column: 2; grid-row: 2; align-self: start; justify-self: end; }
+  body.is-page .page { padding: 110px 0 80px; }
+  .post__body { font-size: 17px; }
+}

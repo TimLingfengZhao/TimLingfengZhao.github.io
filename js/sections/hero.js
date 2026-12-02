@@ -1,5 +1,5 @@
 /* 首屏：暗调照片轮播 + 视差 + 座右铭打字机
- * 英文名用花体，中文名和中文座右铭用行书。 */
+ * 英文名是 Times New Roman，中文名和中文座右铭是楷体。 */
 Site.register({
   id: 'hero',
   _timers: [], _onScroll: null,

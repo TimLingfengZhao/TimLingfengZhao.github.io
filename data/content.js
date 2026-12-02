@@ -17,14 +17,14 @@ window.SITE_CONTENT = {
   profile: {
     name: 'Lingfeng (Tim) Zhao',
     nameCn: '赵凌峰',
-    brand: 'TZ',
+    brand: 'LZ',
     footerNote: { zh: '照片均由本人拍摄。', en: 'All photos by Tim.' }
   },
 
   /* 首屏 */
   hero: {
     eyebrow: 'Computer Science · Quant · Photography',
-    motto: { zh: '要在灰暗的世界里温柔的做事哦', en: 'Be gentle in what you do, even in a dark world.' },
+    motto: { zh: '要在灰暗的世界里温柔的感受哦', en: 'Feel gently, even in a dark world.' },
     interval: 7000,
     slides: [
       { photo: 'dusk-reflection', caption: '呐呐呐 · Yellowstone' },
@@ -33,6 +33,16 @@ window.SITE_CONTENT = {
       { photo: 'misty-walk',      caption: '走向她还是一个人停下 · Yellowstone' },
       { photo: 'river-meadow',    caption: '会想去看看嘛' }
     ]
+  },
+
+  /* 帖子页（#posts 列表页、#post-xxx 文章页）上的固定文字 */
+  posts: {
+    title: 'Posts', titleCn: '帖子',
+    all: { zh: '全部帖子', en: 'All posts' },
+    home: { zh: '返回主页', en: 'Back to home' },
+    loading: { zh: '加载中……', en: 'Loading…' },
+    failed: { zh: '正文没有加载出来。如果你是直接双击 index.html 在本地打开的，浏览器不允许读取帖子文件，放到网站上就正常了。', en: 'The post could not be loaded.' },
+    empty: { zh: '还没有帖子。', en: 'No posts yet.' }
   },
 
   /* 板块顺序：调换这里的顺序，页面和导航会一起变；删掉某一项就是隐藏该板块。
@@ -56,7 +66,7 @@ window.SITE_CONTENT = {
           'Hi, I am Lingfeng (Tim) Zhao.',
           'I am currently a Quant Researcher at <span class="hl">Shanghai Zen Dragon Asset Management</span>.',
           'Previously, I graduated from the <a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a> with degrees in Computer Science &amp; Statistics and in Mathematics, and then from <a class="hl" href="https://www.columbia.edu" target="_blank" rel="noopener">Columbia University</a> with a master\'s in Operations Research.',
-          'My professional interest lies in modeling data with an inherently low signal-to-noise ratio, and in building complex systems to observe the market. As an undergraduate, I took part in research on model selection in reinforcement learning.',
+          'My professional interest lies in modeling markets with complex systems built on data with an inherently low signal-to-noise ratio. As an undergraduate, I took part in research on model selection in reinforcement learning.',
           'Outside of work, I enjoy technology, photography, and traveling.'
         ]
       },
@@ -71,28 +81,38 @@ window.SITE_CONTENT = {
           { what: {
               zh: '运筹学硕士（金融工程方向），<a class="hl" href="https://www.columbia.edu" target="_blank" rel="noopener">哥伦比亚大学</a>',
               en: 'M.S. in Operations Research (Financial Engineering Track), <a class="hl" href="https://www.columbia.edu" target="_blank" rel="noopener">Columbia University</a>' },
-            when: '2025 — 2026' },
+            when: '2025.08 — 2026.12' },
           { what: {
-              zh: '统计与计算机科学学士、数学学士，<a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">伊利诺伊大学厄巴纳-香槟分校</a>',
-              en: 'B.S. in Statistics &amp; Computer Science; B.S. in Mathematics, <a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a>' },
-            when: '2025' }
+              zh: '计算机科学与统计学学士、数学学士，<a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">伊利诺伊大学厄巴纳-香槟分校</a>',
+              en: 'B.S. in Computer Science &amp; Statistics; B.S. in Mathematics, <a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a>' },
+            when: '2025.05' }
         ] },
         { head: { zh: '工作与研究经历', en: 'Professional Experiences' }, items: [
           { what: {
-              zh: '<span class="hl">上海禅龙资产</span>，量化研究员',
-              en: '<span class="hl">Shanghai Zen Dragon Asset Management</span>, Quant Researcher' },
-            when: { zh: '2025 — 至今', en: '2025 — now' } },
+              zh: '<span class="hl">上海禅龙资产</span>，量化研究员（全职）',
+              en: '<span class="hl">Shanghai Zen Dragon Asset Management</span>, Quant Researcher (Full-time)' },
+            when: { zh: '2027.01 起', en: 'From 2027.01' } },
           { what: {
-              zh: '<a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">伊利诺伊大学厄巴纳-香槟分校</a>，强化学习研究（导师：Nan Jiang 教授）',
-              en: '<a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a>, Reinforcement Learning Researcher (with Prof. Nan Jiang)' },
-            when: '2024' },
+              zh: '<span class="hl">上海禅龙资产</span>，量化研究实习生',
+              en: '<span class="hl">Shanghai Zen Dragon Asset Management</span>, Quant Research Intern' },
+            when: '2026.05 — 2026.12' },
+          { what: {
+              zh: '<span class="hl">上海禅龙资产</span>，量化研究实习生（暑期）',
+              en: '<span class="hl">Shanghai Zen Dragon Asset Management</span>, Quant Research Intern (Summer)' },
+            when: '2025.05 — 2025.08' },
+          { what: {
+              zh: '<a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">伊利诺伊大学厄巴纳-香槟分校</a>，强化学习研究',
+              en: '<a class="hl" href="https://illinois.edu" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a>, Reinforcement Learning Researcher' },
+            when: '2024.01 — 2024.08' },
           { what: {
               zh: '<span class="hl">北京脑科学与类脑研究所</span>，强化学习研究实习生',
               en: '<span class="hl">Chinese Institute for Brain Research, Beijing</span>, Reinforcement Learning Research Intern' },
-            when: '2023' }
+            when: '2023.05 — 2023.08' }
         ] },
         { head: { zh: '论文', en: 'Key Publication' }, items: [
-          { what: '<em>Model Selection for Off-policy Evaluation: New Algorithms and Experimental Protocol</em>. NeurIPS 2025 (Poster).', when: '2025' }
+          { what: '<a class="hl" href="https://arxiv.org/abs/2502.08021" target="_blank" rel="noopener"><em>Model Selection for Off-policy Evaluation: New Algorithms and Experimental Protocol</em></a>. ' +
+                  '<a class="hl" href="https://neurips.cc/virtual/2025/poster/116742" target="_blank" rel="noopener">NeurIPS 2025 (Poster)</a>.',
+            when: '2025.12' }
         ] }
       ],
       /* 简历 PDF 确认好之后放到 assets/ 下，并把下面改成：
@@ -108,46 +128,34 @@ window.SITE_CONTENT = {
       ]
     },
 
-    /* Quant：先留空。准备好内容后把 comingSoon 改成 false，
-     * 页面会显示指标卡片、净值曲线（把回测数据填进 chart.series）和策略列表。 */
+    /* Quant：帖子链接列表。帖子本身写在 posts/posts.js（清单）和 posts/*.md（正文）里。
+     * 首页这里只显示最新的 latest 篇，“全部帖子”进入专门的帖子页（#posts）。
+     * 一篇帖子都没有时，显示下面的“敬请期待”。 */
     quant: {
       nav: { zh: '量化', en: 'Quant' }, title: 'Quant', titleCn: '量化',
-      comingSoon: true,
+      latest: 5,
       soon: { zh: '敬请期待', en: 'Coming soon' },
-      soonNote: { zh: '策略、回测与研究笔记，正在整理中。', en: 'Strategies, backtests and research notes are on the way.' },
-      intro: '',
-      metrics: [
-        { label: { zh: '年化收益', en: 'Annual return' }, value: '—' },
-        { label: 'Sharpe', value: '—' },
-        { label: { zh: '最大回撤', en: 'Max drawdown' }, value: '—' },
-        { label: { zh: '回测区间', en: 'Backtest period' }, value: '—' }
-      ],
-      chart: {
-        title: { zh: '累计净值', en: 'Cumulative NAV' },
-        strategyName: { zh: '策略', en: 'Strategy' },
-        benchmarkName: { zh: '基准', en: 'Benchmark' },
-        /* 格式：series: [{ date: '2025-01-02', strategy: 1.00, benchmark: 1.00 }, ...] */
-        series: null
-      },
-      strategies: []
+      soonNote: { zh: '策略、回测与研究笔记，正在整理中。', en: 'Strategies, backtests and research notes are on the way.' }
     },
 
     /* Musics：点一首歌就开始播放，放完自动下一首 */
     music: {
       nav: { zh: '音乐', en: 'Music' }, title: 'Musics', titleCn: '音乐',
-      sub: { zh: '我喜欢和我相似的人。', en: 'I like people who are like me.' },
+      sub: { zh: '感受在梦中', en: 'Feel it, dream time' },
+      /* 说明下面的一行小字：英文花体，中文行书 */
+      subFancy: { zh: '我喜欢和我相似的人', en: 'I like people who are like me' },
       /* 每首歌的写法：
-       *   note      你对这首歌的一句话描述（可以写成 { zh, en }）。留空就不显示。
+       *   note      你对这首歌的一句话描述（可以写成 { zh, en }）。想换行就写 \n。留空时显示占位提示。
        *   itunesId  Apple Music 上的歌曲编号，页面会用它自动取封面、专辑名和 30 秒官方试听
        *   audio     （可选）你自己有权使用的音频文件路径，如 'assets/audio/xxx.mp3'，填了就优先播放它
        *   cover / album / href  （可选）手动指定封面图、专辑名、完整版链接 */
       notePlaceholder: { zh: '（这里放你对这首歌的一句话）', en: '(your one-line note for this song goes here)' },
       tracks: [
-        { title: 'Hotel California', artist: 'Joji', itunesId: 1868663870, note: '' },
-        { title: 'Here With Me', artist: 'd4vd', itunesId: 1842475577, note: '' },
-        { title: '总有一天你会出现在我身边', artist: '棱镜乐队', itunesId: 1761961240, note: '' },
-        { title: '我们想去的地方', artist: '白色海岸', itunesId: 1738194433, note: '' },
-        { title: '喜相逢', artist: 'deca joins', itunesId: 1882286630, note: '' }
+        { title: 'Hotel California', artist: 'Joji', itunesId: 1868663870, note: '沉溺在爱的梦里，海底' },
+        { title: 'Here With Me', artist: 'd4vd', itunesId: 1842475577, note: '难受就流泪吧，(遗憾) 不要憋在心里' },
+        { title: '总有一天你会出现在我身边', artist: '棱镜乐队', itunesId: 1761961240, note: '对的人会在未来等着你哦\n或许? 继续向前走吧' },
+        { title: '我们想去的地方', artist: '白色海岸', itunesId: 1738194433, note: '一起看日落 看夜里的星月 看世界崩坏\n不用怕 我还在呢' },
+        { title: '喜相逢', artist: 'deca joins', itunesId: 1882286630, note: '结束咯 悲伤吗 感受吧' }
       ],
       previewNote: { zh: '30 秒官方试听', en: '30-second official preview' },
       fullLink: { zh: '在 Apple Music 听完整版 ↗', en: 'Listen in full on Apple Music ↗' },
@@ -156,7 +164,7 @@ window.SITE_CONTENT = {
 
     photography: {
       nav: { zh: '摄影', en: 'Photography' }, title: 'Photography', titleCn: '摄影',
-      sub: { zh: '黄石，2026 年秋。点击查看大图，← → 切换。', en: 'Yellowstone, Autumn 2026. Click to enlarge, ← → to browse.' },
+      sub: { zh: '喜欢暗调的照片。让我浸泡在蓝调里吧。<br>黄石，2026 年秋。点击查看大图。', en: 'I love dark-toned photos. Let me soak in the blues.<br>Yellowstone, Autumn 2026. Click to enlarge.' },
       /* 加照片：把大图放进 assets/img/full/，缩略图放进 assets/img/thumb/，文件名相同，然后在这里加一行 */
       photos: [
         { file: 'dusk-reflection', title: '呐呐呐' },
@@ -175,7 +183,7 @@ window.SITE_CONTENT = {
 
     contact: {
       nav: { zh: '联系', en: 'Contact' }, title: 'Contact', titleCn: '联系',
-      line: { zh: '欢迎联系我探讨量化 / 组合管理 / 投资 / 摄影，或者闲聊。', en: 'Feel free to reach out about quant, portfolio management, investing, photography, or just to chat.' },
+      line: { zh: '欢迎联系我探讨量化 / 摄影 / 动漫 / Anything，或者闲聊。', en: 'Feel free to reach out about quant, photography, anime, anything, or just to chat.' },
       base: { zh: 'Base 上海，欢迎世界各地的机会。', en: 'Based in Shanghai. Open to opportunities around the world.' },
       background: 'lakeside-wind',
       links: [

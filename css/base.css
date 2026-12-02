@@ -12,6 +12,7 @@
   --sans: var(--serif);
   --kai: "LXGW WenKai TC", "KaiTi", "STKaiti", "Kaiti SC", "楷体", "Noto Serif SC", serif;
   --xingshu: "Zhi Mang Xing", "STXingkai", "Xingkai SC", "华文行楷", "KaiTi", cursive;
+  --fancy: "Pinyon Script", "Zhi Mang Xing", "STXingkai", "Xingkai SC", "华文行楷", "KaiTi", cursive;   /* 英文花体 + 中文行书 */
   --ease: cubic-bezier(.22, .61, .36, 1);
 }
 
@@ -73,6 +74,8 @@ a { color: inherit; text-decoration: none; }
 .section__num { font: 400 14px/1 var(--sans); letter-spacing: .2em; color: var(--accent); }
 .section__cn { font: 400 max(.5em, 22px)/1 var(--xingshu); color: var(--muted); letter-spacing: .12em; }
 .section__sub { color: var(--muted); margin: -30px 0 40px; font-size: 16px; letter-spacing: .04em; }
+.section__fancy { display: block; margin-top: 6px; font: 400 26px/1.5 var(--fancy); letter-spacing: .02em; color: rgba(236,235,231,.72); }
+:lang(zh) .section__fancy { font-size: 22px; letter-spacing: .12em; }
 .lead { font-size: 22px; color: #fff; }
 .hl { color: var(--accent); transition: color .3s; }
 a.hl { border-bottom: 1px solid rgba(214,173,106,.35); }

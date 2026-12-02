@@ -2,7 +2,7 @@
 """把网站用到的字体下载到 assets/fonts/，让字体随网站一起托管，不依赖外部字体服务。
 
 中文字体很大，所以只下载网站里实际出现过的字（子集）。
-改了 data/content.js 里的中文之后，重新运行一次本脚本：
+改了 data/content.js 里的中文、或者发了新帖子（posts/）之后，重新运行一次本脚本：
 
     python3 tools/fetch-fonts.py
 
@@ -18,16 +18,21 @@ OUT = ROOT / "assets" / "fonts"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 
 # 网站里所有可能出现文字的文件
-sources = [ROOT / "index.html", ROOT / "data" / "content.js", *sorted((ROOT / "js").rglob("*.js"))]
-text = "".join(p.read_text(encoding="utf-8") for p in sources)
-cjk = "".join(sorted(set(re.findall(r"[ -⁯　-〿一-鿿＀-￯]", text))))
+sources = [ROOT / "index.html", ROOT / "data" / "content.js", ROOT / "posts" / "posts.js",
+           *sorted(p for p in (ROOT / "js").rglob("*.js") if "vendor" not in p.parts)]
+posts = sorted((ROOT / "posts").glob("*.md"))          # 帖子正文只进宋体的子集
+read = lambda files: "".join(p.read_text(encoding="utf-8") for p in files)
+text = read(sources)
+cjk = "".join(sorted(set(re.findall(r"[ -⁯　-〿一-鿿＀-￯]", text + read(posts)))))
 han = "".join(sorted(set(re.findall(r"[一-鿿]", text))))
+latin = "".join(chr(c) for c in range(32, 127))
 
 FONTS = [
     # (CSS 里的字体名, Google Fonts 上的名字, 要包含的字, 文件名)
-    ("LXGW WenKai TC", "LXGW WenKai TC", han, "lxgw-wenkai.woff2"),   # 楷体：首屏中文名、Quant 板块（不含标点，标点用系统字体）
+    ("LXGW WenKai TC", "LXGW WenKai TC", han, "lxgw-wenkai.woff2"),   # 楷体：首屏中文名和座右铭（不含标点，标点用系统字体）
     ("Zhi Mang Xing", "Zhi Mang Xing", han, "zhi-mang-xing.woff2"),
     ("Noto Serif SC", "Noto Serif SC", cjk, "noto-serif-sc.woff2"),
+    ("Pinyon Script", "Pinyon Script", latin, "pinyon-script.woff2"),  # 英文花体：Musics 标题下的小字
 ]
 
 

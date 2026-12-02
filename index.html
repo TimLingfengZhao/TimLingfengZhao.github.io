@@ -20,11 +20,12 @@
   <link rel="stylesheet" href="css/sections/music.css">
   <link rel="stylesheet" href="css/sections/photography.css">
   <link rel="stylesheet" href="css/sections/contact.css">
+  <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
 
   <nav class="nav" id="nav">
-    <a class="nav__brand" id="brand" href="#top">TZ<span>.</span></a>
+    <a class="nav__brand" id="brand" href="#top">LZ<span>.</span></a>
     <div class="nav__right">
       <ul class="nav__links" id="navLinks"><!-- 由 js/core.js 按 content.js 的 order 生成 --></ul>
       <button class="nav__lang" id="langToggle">EN</button>
@@ -36,14 +37,18 @@
 
   <main id="app"><!-- 各板块由 js/sections/*.js 渲染 --></main>
 
+  <div class="page" id="page"><!-- 帖子列表页 / 帖子页，由 js/pages.js 渲染 --></div>
+
   <footer class="footer">
     <span id="footerName"></span>
     <span id="footerNote"></span>
   </footer>
 
-  <!-- 内容 → 核心 → 各板块 → 启动 -->
+  <!-- 内容 → 核心 → 帖子 → 各板块 → 启动 -->
   <script src="data/content.js"></script>
   <script src="js/core.js"></script>
+  <script src="posts/posts.js"></script>
+  <script src="js/pages.js"></script>
   <script src="js/sections/hero.js"></script>
   <script src="js/sections/about.js"></script>
   <script src="js/sections/cv.js"></script>

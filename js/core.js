@@ -6,6 +6,7 @@
  *   render   (data, site) => HTML 字符串
  *   init     (sectionEl, data, site) => 绑定交互（可选）
  *   destroy  () => 切换语言重新渲染前的清理，比如停掉音乐（可选）
+ * 板块数据里的 sub 是标题下的一行说明，subFancy 是说明下面再加的一行花体 / 行书小字（都可选）。
  * 文字统一用 site.t(值) 取当前语言：值可以是字符串，也可以是 { zh, en }。
  * ===================================================================== */
 (function () {
@@ -21,6 +22,7 @@
     photo: function (file, size) { return 'assets/img/' + (size || 'full') + '/' + file + '.jpg'; },
     ext: function (href) { return href ? ' href="' + href + '" target="_blank" rel="noopener"' : ''; },
     pad: function (n) { return (n < 10 ? '0' : '') + n; },
+    homeTitle: function () { var p = Site.content.profile; return Site.lang === 'zh' ? p.nameCn + ' · ' + p.name : p.name; },
     t: function (v) {
       if (v && typeof v === 'object' && !Array.isArray(v) && ('zh' in v || 'en' in v)) return v[Site.lang] != null ? v[Site.lang] : (v.zh != null ? v.zh : v.en);
       return v == null ? '' : v;
@@ -54,7 +56,7 @@
       observers.forEach(function (o) { o.disconnect(); }); observers = [];
 
       document.documentElement.lang = Site.lang === 'zh' ? 'zh-CN' : 'en';
-      document.title = Site.lang === 'zh' ? c.profile.nameCn + ' · ' + c.profile.name : c.profile.name;
+      document.title = Site.homeTitle();
       $('#brand').innerHTML = c.profile.brand + '<span>.</span>';
       $('#langToggle').textContent = Site.lang === 'zh' ? 'EN' : '中文';
       $('#langToggle').setAttribute('aria-label', Site.lang === 'zh' ? 'Switch to English' : '切换到中文');
@@ -69,14 +71,14 @@
         var mod = modules[id], data = c.sections[id];
         if (!mod || !data) { console.warn('[site] 板块 "' + id + '" 缺少模块文件或数据，已跳过'); return; }
         count++;
-        var sec = document.createElement('section'), sub = t(data.sub);
+        var sec = document.createElement('section'), sub = t(data.sub), fancy = t(data.subFancy);
         sec.id = id;
         sec.className = 'section section--' + id + (count % 2 === 0 && !mod.noAlt ? ' section--alt' : '');
         sec.innerHTML =
           '<div class="container"><h2 class="section__title reveal"><span class="section__num">' + Site.pad(count) + '</span>' +
             '<span class="section__name">' + t(data.title) + '</span>' +
             (Site.lang === 'zh' && data.titleCn ? '<span class="section__cn">' + data.titleCn + '</span>' : '') + '</h2>' +
-          (sub ? '<p class="section__sub reveal">' + sub + '</p>' : '') + '</div>' +
+          (sub || fancy ? '<p class="section__sub reveal">' + sub + (fancy ? '<span class="section__fancy">' + fancy + '</span>' : '') + '</p>' : '') + '</div>' +
           '<div class="section__body' + (mod.wide ? '' : ' container') + '">' + mod.render(data, Site) + '</div>';
         main.appendChild(sec);
         if (mod.init) mod.init(sec, data, Site);
@@ -100,6 +102,8 @@
       }, { rootMargin: '-45% 0px -50% 0px' });
       Site.$$('#app > section').forEach(function (s) { spy.observe(s); });
       observers.push(io, spy);
+
+      if (Site.pages) Site.pages.route(true);   /* 帖子页（js/pages.js）：地址是 #posts / #post-xxx 时显示 */
     }
   };
 })();

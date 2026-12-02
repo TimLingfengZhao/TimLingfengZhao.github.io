@@ -15,9 +15,12 @@ Site.register({
 
   destroy: function () { if (this._audio) { this._audio.pause(); this._audio = null; } },
 
+  /* 描述里的换行（\n）在页面上也换行 */
+  br: function (s) { return String(s).split('\n').join('<br>'); },
+
   /* 没写描述时显示占位提示，写了就显示描述 */
   noteHtml: function (tr, d, site) {
-    var n = site.t(tr.note);
+    var n = this.br(site.t(tr.note));
     return n ? '<span class="track__note">' + n + '</span>' : '<span class="track__note track__note--empty">' + site.t(d.notePlaceholder) + '</span>';
   },
 
@@ -55,7 +58,7 @@ Site.register({
       label.style.background = self.cover(tr, i);
       k.textContent = 'No. ' + site.pad(i + 1); t.textContent = tr.title;
       a.textContent = tr.artist + (tr.album ? ' · ' + tr.album : '');
-      quote.textContent = n ? '“' + n + '”' : '';
+      quote.innerHTML = n ? '“' + self.br(n) + '”' : '';
       if (tr.audio) note.textContent = '';
       else if (tr.preview) note.innerHTML = site.t(d.previewNote) + (tr.href ? ' · <a href="' + tr.href + '" target="_blank" rel="noopener">' + site.t(d.fullLink) + '</a>' : '');
       else note.textContent = lookupFailed ? site.t(d.blockedNote) : '';
