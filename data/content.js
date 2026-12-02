@@ -12,7 +12,7 @@
  * ===================================================================== */
 window.SITE_CONTENT = {
 
-  defaultLang: 'zh',
+  defaultLang: 'en',   /* 第一次打开时显示的语言：'en' 英文，'zh' 中文。访客点过切换按钮后会记住他自己的选择 */
 
   profile: {
     name: 'Lingfeng (Tim) Zhao',

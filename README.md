@@ -25,7 +25,7 @@ assets/img/thumb/       缩略图（照片墙）
 ## 常见修改
 
 - **改文字**：打开 `data/content.js`。需要中英文两个版本的文字写成 `{ zh: '中文', en: 'English' }`，两种语言一样的直接写字符串。
-- **默认语言**：`content.js` 里的 `defaultLang`，现在是 `'zh'`。右上角按钮可以切换。
+- **默认语言**：`content.js` 里的 `defaultLang`，现在是 `'en'`（英文）。右上角按钮可以切换。
 - **调整板块顺序或隐藏板块**：改 `content.js` 里的 `order` 数组。导航和编号会自动跟着变。Projects 板块目前没写进 `order`，所以不显示。
 - **加照片**：大图放 `assets/img/full/`，同名缩略图放 `assets/img/thumb/`，在 `photography.photos` 里加一行。首屏背景在 `hero.slides` 里改。
 - **音乐**：改 `music.tracks`。每首歌的 `note` 是你自己的一句话描述，想换行就写 `\n`，留空时页面显示占位提示。

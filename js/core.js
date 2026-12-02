@@ -15,7 +15,7 @@
 
   var Site = window.Site = {
     content: null,
-    lang: 'zh',
+    lang: 'en',
     register: function (mod) { modules[mod.id] = mod; },
     $: function (s, r) { return (r || document).querySelector(s); },
     $$: function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); },
@@ -30,8 +30,8 @@
 
     boot: function () {
       var c = Site.content = window.SITE_CONTENT, $ = Site.$, nav = $('#nav');
-      Site.lang = c.defaultLang || 'zh';
-      try { var saved = localStorage.getItem('site-lang'); if (saved === 'zh' || saved === 'en') Site.lang = saved; } catch (e) {}
+      Site.lang = c.defaultLang || 'en';
+      try { var saved = localStorage.getItem('site-lang-v2'); if (saved === 'zh' || saved === 'en') Site.lang = saved; } catch (e) {}
 
       var onScroll = function () { nav.classList.toggle('is-scrolled', window.scrollY > 40); };
       window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
@@ -44,7 +44,7 @@
 
     setLang: function (lang) {
       Site.lang = lang;
-      try { localStorage.setItem('site-lang', lang); } catch (e) {}
+      try { localStorage.setItem('site-lang-v2', lang); } catch (e) {}
       var y = window.scrollY;
       Site.render();
       window.scrollTo(0, y);
