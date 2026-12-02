@@ -35,7 +35,7 @@ assets/img/thumb/       缩略图（照片墙）
   3. 图片放 `posts/img/`，在 Markdown 里写 `![说明](posts/img/xxx.png)`。
   
   `posts/posts.js` 开头有完整的写法说明。一篇帖子都没有时，Quant 板块显示“敬请期待”。注意：直接双击 `index.html` 本地预览时，浏览器不允许读取 `.md` 文件，帖子正文打不开，放到网站上就正常；本地想看正文可以在这个文件夹里运行 `python3 -m http.server`，然后打开 `http://localhost:8000`。
-- **字体**：英文正文是 Times New Roman，首屏中文名和座右铭是楷体（霞鹜文楷），各板块的中文小标题是行书 Zhi Mang Xing，每首歌下面的那句话和唱片下方的引语是笔画更细的行书 Long Cang，Musics 标题下那行小字英文是花体 Pinyon Script、中文是行书。字体文件放在 `assets/fonts/`，随网站一起托管，中文只包含网站里出现过的字。改了中文内容或者发了新帖子后运行一次 `python3 tools/fetch-fonts.py` 重新生成（需要能访问 Google Fonts）；不运行也不会坏，新出现的字会用系统字体显示。
+- **字体**：英文正文是 Times New Roman，首屏中文名、座右铭和每首歌下面的那句话是楷体（霞鹜文楷），各板块的中文小标题是行书 Zhi Mang Xing，唱片下方的引语是笔画更细的行书 Long Cang，Musics 标题下那行小字英文是花体 Pinyon Script、中文是行书。字体文件放在 `assets/fonts/`，随网站一起托管，中文只包含网站里出现过的字。改了中文内容或者发了新帖子后运行一次 `python3 tools/fetch-fonts.py` 重新生成（需要能访问 Google Fonts）；不运行也不会坏，新出现的字会用系统字体显示。
 
 ## 新增一个板块
 

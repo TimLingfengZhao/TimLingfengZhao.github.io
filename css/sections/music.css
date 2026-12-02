@@ -51,7 +51,7 @@
 .track__main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .track__main b { font-weight: 400; font-size: 19px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .track__main em { font-style: normal; font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.track__note { margin-top: 6px; font: 400 23px/1.5 var(--xingshu-thin); letter-spacing: .04em; color: rgba(236,235,231,.86); }   /* 每首歌下面的那句话：细笔画行书 */
+.track__note { margin-top: 6px; font: 400 18px/1.6 var(--kai); letter-spacing: .04em; color: rgba(236,235,231,.86); }   /* 每首歌下面的那句话：楷体 */
 .track__note--empty { color: rgba(155,152,144,.55); font: italic 400 14px/1.6 var(--serif); letter-spacing: 0; }
 .track__state { position: relative; width: 22px; height: 16px; }
 .track__play { position: absolute; inset: 0; font-size: 11px; line-height: 16px; color: var(--muted); opacity: 0; transition: opacity .3s, color .3s; }

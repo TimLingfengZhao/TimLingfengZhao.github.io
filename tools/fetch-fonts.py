@@ -29,9 +29,9 @@ latin = "".join(chr(c) for c in range(32, 127))
 
 FONTS = [
     # (CSS 里的字体名, Google Fonts 上的名字, 要包含的字, 文件名)
-    ("LXGW WenKai TC", "LXGW WenKai TC", han, "lxgw-wenkai.woff2"),   # 楷体：首屏中文名和座右铭（不含标点，标点用系统字体）
+    ("LXGW WenKai TC", "LXGW WenKai TC", han, "lxgw-wenkai.woff2"),   # 楷体：首屏中文名、座右铭、每首歌下面的那句话（不含标点，标点用系统字体）
     ("Zhi Mang Xing", "Zhi Mang Xing", han, "zhi-mang-xing.woff2"),   # 行书（笔画粗）：各板块标题旁的中文小字
-    ("Long Cang", "Long Cang", han, "long-cang.woff2"),               # 行书（笔画细）：每首歌下面的那句话、唱片下方的引语
+    ("Long Cang", "Long Cang", han, "long-cang.woff2"),               # 行书（笔画细）：唱片下方的引语
     ("Noto Serif SC", "Noto Serif SC", cjk, "noto-serif-sc.woff2"),
     ("Pinyon Script", "Pinyon Script", latin, "pinyon-script.woff2"),  # 英文花体：Musics 标题下的小字
 ]
