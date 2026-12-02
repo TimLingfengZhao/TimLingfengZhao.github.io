@@ -25,7 +25,7 @@ han = "".join(sorted(set(re.findall(r"[一-鿿]", text))))
 
 FONTS = [
     # (CSS 里的字体名, Google Fonts 上的名字, 要包含的字, 文件名)
-    ("LXGW WenKai TC", "LXGW WenKai TC", cjk, "lxgw-wenkai.woff2"),   # 楷体：首屏中文名、Quant 板块
+    ("LXGW WenKai TC", "LXGW WenKai TC", han, "lxgw-wenkai.woff2"),   # 楷体：首屏中文名、Quant 板块（不含标点，标点用系统字体）
     ("Zhi Mang Xing", "Zhi Mang Xing", han, "zhi-mang-xing.woff2"),
     ("Noto Serif SC", "Noto Serif SC", cjk, "noto-serif-sc.woff2"),
 ]

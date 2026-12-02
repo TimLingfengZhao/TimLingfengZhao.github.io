@@ -10,7 +10,7 @@
   --serif: "Times New Roman", Times, "Noto Serif SC", "Songti SC", "SimSun", serif;
   --serif-cn: var(--serif);
   --sans: var(--serif);
-  --kai: "LXGW WenKai TC", "KaiTi", "STKaiti", "Kaiti SC", "楷体", serif;
+  --kai: "LXGW WenKai TC", "KaiTi", "STKaiti", "Kaiti SC", "楷体", "Noto Serif SC", serif;
   --xingshu: "Zhi Mang Xing", "STXingkai", "Xingkai SC", "华文行楷", "KaiTi", cursive;
   --ease: cubic-bezier(.22, .61, .36, 1);
 }
