@@ -24,7 +24,7 @@ window.SITE_CONTENT = {
   /* 首屏 */
   hero: {
     eyebrow: 'Computer Science · Quant · Photography',
-    motto: { zh: '要在灰暗的世界里温柔的做事哦', en: 'Be gentle in what you do, even in a gray world.' },
+    motto: { zh: '要在灰暗的世界里温柔的做事哦', en: 'Be gentle in what you do, even in a dark world.' },
     interval: 7000,
     slides: [
       { photo: 'dusk-reflection', caption: '呐呐呐 · Yellowstone' },
@@ -135,7 +135,7 @@ window.SITE_CONTENT = {
     /* Musics：点一首歌就开始播放，放完自动下一首 */
     music: {
       nav: { zh: '音乐', en: 'Music' }, title: 'Musics', titleCn: '音乐',
-      sub: { zh: '我喜欢梦里的感觉，和我相似的人。', en: 'I like the feeling of being in a dream, and people who are like me.' },
+      sub: { zh: '我喜欢和我相似的人。', en: 'I like people who are like me.' },
       /* 每首歌的写法：
        *   note      你对这首歌的一句话描述（可以写成 { zh, en }）。留空就不显示。
        *   itunesId  Apple Music 上的歌曲编号，页面会用它自动取封面、专辑名和 30 秒官方试听

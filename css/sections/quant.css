@@ -63,7 +63,9 @@
 /* 敬请期待 */
 .quant__soon { text-align: center; padding: 10px 0 20px; }
 .quant__soon-big { display: block; color: #fff; }
-.quant__soon--zh .quant__soon-big { font: 400 clamp(56px, 8vw, 104px)/1.2 var(--xingshu); letter-spacing: .2em; padding-left: .2em; }
+/* 中文用楷体（标题右边的“量化”小字仍是行书） */
+.quant__soon--zh .quant__soon-big { font: 400 clamp(48px, 7vw, 92px)/1.2 var(--kai); letter-spacing: .3em; padding-left: .3em; }
+.quant__soon--zh p { font-family: var(--kai); font-size: 19px; }
 .quant__soon--en .quant__soon-big { font: italic 400 clamp(48px, 7vw, 92px)/1.2 var(--serif); }
 .quant__soon-line { display: block; width: min(520px, 80%); height: 56px; margin: 26px auto 22px; overflow: visible; }
 .quant__soon-line path { fill: none; stroke: var(--accent); stroke-width: 1.5; vector-effect: non-scaling-stroke; stroke-dasharray: 5 7; animation: soon 40s linear infinite; opacity: .8; }

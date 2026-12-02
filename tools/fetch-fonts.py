@@ -22,11 +22,10 @@ sources = [ROOT / "index.html", ROOT / "data" / "content.js", *sorted((ROOT / "j
 text = "".join(p.read_text(encoding="utf-8") for p in sources)
 cjk = "".join(sorted(set(re.findall(r"[ -⁯　-〿一-鿿＀-￯]", text))))
 han = "".join(sorted(set(re.findall(r"[一-鿿]", text))))
-name_cn = re.search(r"nameCn:\s*'([^']+)'", text).group(1)   # 首屏中文名，用楷体
 
 FONTS = [
     # (CSS 里的字体名, Google Fonts 上的名字, 要包含的字, 文件名)
-    ("LXGW WenKai TC", "LXGW WenKai TC", name_cn, "lxgw-wenkai-name.woff2"),
+    ("LXGW WenKai TC", "LXGW WenKai TC", cjk, "lxgw-wenkai.woff2"),   # 楷体：首屏中文名、Quant 板块
     ("Zhi Mang Xing", "Zhi Mang Xing", han, "zhi-mang-xing.woff2"),
     ("Noto Serif SC", "Noto Serif SC", cjk, "noto-serif-sc.woff2"),
 ]
