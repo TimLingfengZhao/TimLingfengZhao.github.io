@@ -31,7 +31,8 @@
     boot: function () {
       var c = Site.content = window.SITE_CONTENT, $ = Site.$, nav = $('#nav');
       Site.lang = c.defaultLang || 'en';
-      try { var saved = localStorage.getItem('site-lang-v2'); if (saved === 'zh' || saved === 'en') Site.lang = saved; } catch (e) {}
+      /* 每次新打开网站都从默认语言开始；切换后的选择只在这一次访问里记住（刷新、看帖子页不会跳回去） */
+      try { var saved = sessionStorage.getItem('site-lang'); if (saved === 'zh' || saved === 'en') Site.lang = saved; } catch (e) {}
 
       var onScroll = function () { nav.classList.toggle('is-scrolled', window.scrollY > 40); };
       window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
@@ -44,7 +45,7 @@
 
     setLang: function (lang) {
       Site.lang = lang;
-      try { localStorage.setItem('site-lang-v2', lang); } catch (e) {}
+      try { sessionStorage.setItem('site-lang', lang); } catch (e) {}
       var y = window.scrollY;
       Site.render();
       window.scrollTo(0, y);
