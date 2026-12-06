@@ -25,7 +25,7 @@ Site.register({
   },
 
   render: function (d, site) {
-    var self = this;
+    var self = this, first = d.firstNumber == null ? 1 : d.firstNumber;
     return '<div class="music">' +
       '<div class="music__deck reveal">' +
         '<button class="vinyl" aria-label="播放 / 暂停"><span class="vinyl__disc"><span class="vinyl__label"></span></span><span class="vinyl__arm"></span></button>' +
@@ -36,7 +36,7 @@ Site.register({
       '</div>' +
       '<ol class="tracks">' + d.tracks.map(function (t, i) {
         return '<li class="reveal"><button class="track" data-i="' + i + '">' +
-          '<span class="track__num">' + site.pad(i + 1) + '</span>' +
+          '<span class="track__num">' + site.pad(i + first) + '</span>' +
           '<span class="track__cover" style="background:' + self.cover(t, i) + '"></span>' +
           '<span class="track__main"><b>' + t.title + '</b><em>' + t.artist + '<span class="track__album">' + (t.album ? ' · ' + t.album : '') + '</span></em>' + self.noteHtml(t, d, site) + '</span>' +
           '<span class="track__state"><span class="track__play">▶</span><span class="track__eq"><i></i><i></i><i></i><i></i></span></span></button></li>';
@@ -44,7 +44,7 @@ Site.register({
   },
 
   init: function (el, d, site) {
-    var self = this, $ = site.$, root = $('.music', el), rows = site.$$('.track', el), tracks = d.tracks;
+    var self = this, $ = site.$, root = $('.music', el), rows = site.$$('.track', el), tracks = d.tracks, first = d.firstNumber == null ? 1 : d.firstNumber;
     var label = $('.vinyl__label', el), k = $('.music__now-k', el), t = $('.music__now-t', el), a = $('.music__now-a', el);
     var quote = $('.music__quote', el), bar = $('.music__bar i', el), note = $('.music__note', el);
     var audio = this._audio = new Audio(), cur = 0, loaded = '', lookupFailed = false;
@@ -56,9 +56,9 @@ Site.register({
       cur = i; var tr = tracks[i], n = site.t(tr.note);
       rows.forEach(function (r, j) { r.classList.toggle('is-active', j === i); });
       label.style.background = self.cover(tr, i);
-      k.textContent = 'No. ' + site.pad(i + 1); t.textContent = tr.title;
+      k.textContent = 'No. ' + site.pad(i + first); t.textContent = tr.title;
       a.textContent = tr.artist + (tr.album ? ' · ' + tr.album : '');
-      quote.innerHTML = n ? '“' + self.br(n) + '”' : '';
+      quote.innerHTML = !n ? '' : /[“”"「」]/.test(n) ? self.br(n) : '“' + self.br(n) + '”';   /* 自带引号的句子不再套一层引号 */
       if (tr.audio) note.textContent = '';
       else if (tr.preview) note.innerHTML = site.t(d.previewNote) + (tr.href ? ' · <a href="' + tr.href + '" target="_blank" rel="noopener">' + site.t(d.fullLink) + '</a>' : '');
       else note.textContent = lookupFailed ? site.t(d.blockedNote) : '';
