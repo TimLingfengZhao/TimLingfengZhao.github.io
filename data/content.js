@@ -145,6 +145,7 @@ window.SITE_CONTENT = {
     music: {
       nav: { zh: '音乐', en: 'Music' }, title: 'Musics', titleCn: '音乐',
       sub: { zh: '感受在梦中', en: 'Feel it, dream time' },
+      firstNumber: 0,   /* 列表从几号开始编号：0 就是 00、01、02……，1 就是 01、02…… */
       /* 想在说明下面再加一行小字（英文花体、中文行书），加一行：subFancy: { zh: '……', en: '……' }, */
       /* 每首歌的写法：
        *   note      你对这首歌的一句话描述（可以写成 { zh, en }）。想换行就写 \n。留空时显示占位提示。
@@ -153,6 +154,7 @@ window.SITE_CONTENT = {
        *   cover / album / href  （可选）手动指定封面图、专辑名、完整版链接 */
       notePlaceholder: { zh: '（这里放你对这首歌的一句话）', en: '(your one-line note for this song goes here)' },
       tracks: [
+        { title: '无法拥有的人要好好告别', artist: '棱镜乐队', itunesId: 1761943906, note: '“行吧 再见”\n才没有流泪' },
         { title: 'Hotel California', artist: 'Joji', itunesId: 1868663870, note: '沉溺在爱的梦里，海底' },
         { title: 'Here With Me', artist: 'd4vd', itunesId: 1842475577, note: '难受就流泪吧，遗憾 不要憋在心里' },
         { title: '总有一天你会出现在我身边', artist: '棱镜乐队', itunesId: 1761961240, note: '喜欢的人会一直喜欢\n对的人一定会相遇 相拥' },

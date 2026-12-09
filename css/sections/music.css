@@ -65,6 +65,33 @@
 @keyframes eq { 50% { height: 100%; } }
 
 
+/* 电脑上：整个音乐板块按屏幕高度排版，标题、唱片和六首歌一屏放完，不用再往下滑。
+ * 尺寸跟着屏幕高度（vh）等比缩放；屏幕特别矮时缩到下限为止，放不下的部分照常滚动。 */
+@media (min-width: 901px) {
+  .section--music {
+    min-height: calc(100vh - 72px); box-sizing: border-box; padding: clamp(18px, 3vh, 64px) 0;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .section--music .section__title { font-size: min(clamp(34px, 4.4vw, 56px), 5.2vh); margin-bottom: clamp(18px, 3.6vh, 48px); }
+  .section--music .section__sub { margin: calc(clamp(18px, 3.6vh, 48px) * -.55) 0 clamp(12px, 2.6vh, 40px); font-size: clamp(13px, 1.7vh, 16px); }
+
+  .music { align-items: center; }
+  .music__deck { position: static; }   /* 不再吸顶：列表一屏放完，唱片和列表始终对齐 */
+  .vinyl { width: min(340px, 100%, 36vh); }
+  .music__now { margin-top: clamp(16px, 3.6vh, 38px); gap: clamp(2px, .6vh, 6px); }
+  .music__now-t { font-size: clamp(19px, 2.7vh, 26px); }
+  .music__quote { margin-top: clamp(8px, 1.6vh, 16px); min-height: 3.1em; font-size: clamp(19px, 2.7vh, 26px); }   /* 留足两行，换歌时唱片不会上下跳 */
+  .music__bar { margin-top: clamp(10px, 2vh, 22px); }
+  .music__note { margin-top: clamp(8px, 1.4vh, 14px); }
+
+  .track { padding: clamp(6px, 1.25vh, 18px) 8px; }
+  .track__cover { width: clamp(38px, 5.4vh, 54px); height: clamp(38px, 5.4vh, 54px); }
+  .track__main { gap: 1px; }
+  .track__main b { font-size: clamp(14px, 1.9vh, 19px); line-height: 1.4; }
+  .track__main em { font-size: clamp(11.5px, 1.4vh, 14px); line-height: 1.4; }
+  .track__note { margin-top: clamp(2px, .5vh, 6px); font-size: clamp(13.5px, 1.8vh, 18px); line-height: 1.5; }
+}
+
 @media (max-width: 900px) {
   .music { grid-template-columns: 1fr; }
   .music__deck { position: static; }
