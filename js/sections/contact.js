@@ -7,7 +7,7 @@ Site.register({
       '<p class="contact__line reveal">' + site.t(d.line) + '</p>' +
       (d.base ? '<p class="contact__base reveal">' + site.t(d.base) + '</p>' : '') +
       '<div class="contact__links reveal">' + d.links.map(function (l) {
-        var attrs = !l.href ? ' class="ph-link"' : (l.href.indexOf('mailto:') === 0 ? ' href="' + l.href + '"' : site.ext(l.href));
+        var attrs = !l.href ? ' class="ph-link"' : (/^(mailto|tel):/.test(l.href) ? ' href="' + l.href + '"' : site.ext(l.href));
         return '<a' + attrs + '>' + (l.kind ? '<small>' + site.t(l.kind) + '</small>' : '') + '<span>' + site.t(l.label) + '</span></a>';
       }).join('') + '</div>';
   }

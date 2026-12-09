@@ -207,6 +207,8 @@ window.SITE_CONTENT = {
       background: 'lakeside-wind',
       links: [
         { kind: 'Email', label: 'zhaolingfeng007@gmail.com', href: 'mailto:zhaolingfeng007@gmail.com' },
+        { kind: { zh: '手机 · 美国', en: 'Phone · US' }, label: '+1 217 305 1986', href: 'tel:+12173051986' },
+        { kind: { zh: '手机 · 中国', en: 'Phone · China' }, label: '+86 182 0131 1322', href: 'tel:+8618201311322' },
         { kind: 'LinkedIn', label: 'linkedin.com/in/timzhao1', href: 'https://www.linkedin.com/in/timzhao1' },
         { kind: 'GitHub', label: 'github.com/TimLingfengZhao', href: 'https://github.com/TimLingfengZhao' }
       ]
