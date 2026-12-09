@@ -183,7 +183,24 @@ window.SITE_CONTENT = {
         { file: 'terrace',         title: '冷冷的墙壁' },
         { file: 'elk',             title: '是小鹿和鸟呀' },
         { file: 'forest-elk',      title: '林中小鹿' },
-        { file: 'bison-hills',     title: '群牛睡在山峦，梦里群星点点' }
+        { file: 'bison-hills',     title: '群牛睡在山峦，梦里群星点点' },
+        /* 智利，2026 年 3 月：Tim 自己调色裁切的成品，只缩小了尺寸 */
+        { file: 'chile-towers',        title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-alpenglow',     title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-cloud-cap',     title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-summit-mist',   title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-massif',        title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-horn-peak',     title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-glacier',       title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-lake-vista',    title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-road-view',     title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-river-valley',  title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-refugio',       title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-ferry-bay',     title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-blue-boat',     title: { zh: '智利', en: 'Chile' } },
+        { file: 'chile-bird',          title: { zh: '智利', en: 'Chile' } },
+        { file: 'blossom-closeup',    title: { zh: '樱花', en: 'Cherry blossoms' } },
+        { file: 'blossom-lamp',       title: { zh: '樱花', en: 'Cherry blossoms' } }
       ]
     },
 
