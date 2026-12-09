@@ -181,7 +181,9 @@ window.SITE_CONTENT = {
         { file: 'road-trip',       title: '可是啊在旅途中' },
         { file: 'river-meadow',    title: '会想去看看嘛' },
         { file: 'terrace',         title: '冷冷的墙壁' },
-        { file: 'elk',             title: '是小鹿和鸟呀' }
+        { file: 'elk',             title: '是小鹿和鸟呀' },
+        { file: 'forest-elk',      title: '林中小鹿' },
+        { file: 'bison-hills',     title: '群牛睡在山峦，梦里群星点点' }
       ]
     },
 
