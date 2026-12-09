@@ -152,9 +152,7 @@ window.SITE_CONTENT = {
        *   audio     （可选）你自己有权使用的音频文件路径，如 'assets/audio/xxx.mp3'，填了就优先播放它
        *   cover / album / href  （可选）手动指定封面图、专辑名、完整版链接 */
       notePlaceholder: { zh: '（这里放你对这首歌的一句话）', en: '(your one-line note for this song goes here)' },
-      firstNumber: 0,   /* 列表从几号开始编号：0 就是 00、01、02……，1 就是 01、02…… */
       tracks: [
-        { title: '无法拥有的人要好好告别', artist: '棱镜乐队', itunesId: 1761943906, note: '“行吧 再见”\n才没有流泪' },
         { title: 'Hotel California', artist: 'Joji', itunesId: 1868663870, note: '沉溺在爱的梦里，海底' },
         { title: 'Here With Me', artist: 'd4vd', itunesId: 1842475577, note: '难受就流泪吧，遗憾 不要憋在心里' },
         { title: '总有一天你会出现在我身边', artist: '棱镜乐队', itunesId: 1761961240, note: '喜欢的人会一直喜欢\n对的人一定会相遇 相拥' },
