@@ -183,20 +183,7 @@ window.SITE_CONTENT = {
         { file: 'terrace',         title: '冷冷的墙壁' },
         { file: 'elk',             title: '是小鹿和鸟呀' },
         { file: 'forest-elk',      title: '林中小鹿' },
-        { file: 'bison-hills',     title: '群牛睡在山峦，梦里群星点点' },
-        /* 智利，2026 年 3 月：相机直出（未调色），标题暂用“智利” */
-        { file: 'chile-towers-lake',    title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-fjord',          title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-alpenglow',      title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-glacier-hiker',  title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-peak-clouds',    title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-waterfall',      title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-towers-gold',    title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-dusk-ridge',     title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-glacier-face',   title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-cloud-cap',      title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-summit-mist',    title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-red-boat',       title: { zh: '智利', en: 'Chile' } }
+        { file: 'bison-hills',     title: '群牛睡在山峦，梦里群星点点' }
       ]
     },
 
