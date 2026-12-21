@@ -169,38 +169,62 @@ window.SITE_CONTENT = {
     photography: {
       nav: { zh: '摄影', en: 'Photography' }, title: 'Photography', titleCn: '摄影',
       sub: { zh: '喜欢暗调的照片', en: 'I love dark-toned photos' },
-      /* 加照片：把大图放进 assets/img/full/，缩略图放进 assets/img/thumb/，文件名相同，然后在这里加一行 */
-      photos: [
-        { file: 'dusk-reflection', title: '呐呐呐' },
-        { file: 'canyon-falls',    title: '呼呼呼' },
-        { file: 'steam-sunrise',   title: '嘟嘟嘟' },
-        { file: 'meadow-stroll',   title: '呼' },
-        { file: 'lakeside-wind',   title: '相伴在晚风里' },
-        { file: 'misty-walk',      title: '走向她还是一个人停下' },
-        { file: 'pale-sun',        title: '浅蓝色的太阳' },
-        { file: 'road-trip',       title: '可是啊在旅途中' },
-        { file: 'river-meadow',    title: '会想去看看嘛' },
-        { file: 'terrace',         title: '冷冷的墙壁' },
-        { file: 'elk',             title: '是小鹿和鸟呀' },
-        { file: 'forest-elk',      title: '林中小鹿' },
-        { file: 'bison-hills',     title: '群牛睡在山峦，梦里群星点点' },
-        /* 智利，2026 年 3 月：Tim 自己调色裁切的成品，只缩小了尺寸 */
-        { file: 'chile-towers',        title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-alpenglow',     title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-cloud-cap',     title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-summit-mist',   title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-massif',        title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-horn-peak',     title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-glacier',       title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-lake-vista',    title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-road-view',     title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-river-valley',  title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-refugio',       title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-ferry-bay',     title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-blue-boat',     title: { zh: '智利', en: 'Chile' } },
-        { file: 'chile-bird',          title: { zh: '智利', en: 'Chile' } },
-        { file: 'blossom-closeup',    title: { zh: '樱花', en: 'Cherry blossoms' } },
-        { file: 'blossom-lamp',       title: { zh: '樱花', en: 'Cherry blossoms' } }
+      /* 照片按地点分组。加照片：大图放 assets/img/full/，同名缩略图放 assets/img/thumb/，在对应分组的 photos 里加一行。
+         新开一个地点就在 albums 里加一组：{ id, place, note, photos: [...] } */
+      albums: [
+        {
+          id: 'yellowstone', place: { zh: '黄石', en: 'Yellowstone' }, note: { zh: '美国 · 怀俄明', en: 'Wyoming, USA' },
+          photos: [
+            { file: 'dusk-reflection', title: '呐呐呐' },
+            { file: 'canyon-falls',    title: '呼呼呼' },
+            { file: 'steam-sunrise',   title: '嘟嘟嘟' },
+            { file: 'meadow-stroll',   title: '呼' },
+            { file: 'lakeside-wind',   title: '相伴在晚风里' },
+            { file: 'misty-walk',      title: '走向她还是一个人停下' },
+            { file: 'pale-sun',        title: '浅蓝色的太阳' },
+            { file: 'road-trip',       title: '可是啊在旅途中' },
+            { file: 'river-meadow',    title: '会想去看看嘛' },
+            { file: 'terrace',         title: '冷冷的墙壁' },
+            { file: 'elk',             title: '是小鹿和鸟呀' },
+            { file: 'forest-elk',      title: '林中小鹿' },
+            { file: 'bison-hills',     title: '群牛睡在山峦，梦里群星点点' }
+          ]
+        },
+        {
+          /* 2026 年 3 月：Tim 自己调色裁切的成品，只缩小了尺寸 */
+          id: 'patagonia', place: { zh: '智利 · 巴塔哥尼亚', en: 'Patagonia, Chile' }, note: { zh: '2026 年 3 月', en: 'March 2026' },
+          photos: [
+            { file: 'chile-towers',        title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-alpenglow',     title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-cloud-cap',     title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-summit-mist',   title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-massif',        title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-horn-peak',     title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-glacier',       title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-lake-vista',    title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-road-view',     title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-river-valley',  title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-refugio',       title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-ferry-bay',     title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-blue-boat',     title: { zh: '智利', en: 'Chile' } },
+            { file: 'chile-bird',          title: { zh: '智利', en: 'Chile' } }
+          ]
+        },
+        {
+          id: 'niagara', place: { zh: '尼亚加拉瀑布', en: 'Niagara Falls' }, note: { zh: '美国 · 纽约州', en: 'New York, USA' },
+          photos: [
+            { file: 'niagara-stairs',    title: '走在弯曲的路上会抵达终点嘛' },
+            { file: 'niagara-overlook',  title: '我会一直一直一直喜欢你' },
+            { file: 'niagara-fort-dusk', title: '让我安静的带在你旁边吧 永远' }
+          ]
+        },
+        {
+          id: 'blossoms', place: { zh: '樱花', en: 'Cherry blossoms' }, note: '',
+          photos: [
+            { file: 'blossom-closeup', title: { zh: '樱花', en: 'Cherry blossoms' } },
+            { file: 'blossom-lamp',    title: { zh: '樱花', en: 'Cherry blossoms' } }
+          ]
+        }
       ]
     },
 
