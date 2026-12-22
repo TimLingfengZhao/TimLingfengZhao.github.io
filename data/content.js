@@ -199,6 +199,10 @@ window.SITE_CONTENT = {
         { file: 'chile-ferry-bay',     title: { zh: '智利', en: 'Chile' } },
         { file: 'chile-blue-boat',     title: { zh: '智利', en: 'Chile' } },
         { file: 'chile-bird',          title: { zh: '智利', en: 'Chile' } },
+        /* 尼亚加拉瀑布 */
+        { file: 'niagara-stairs',      title: '走在弯曲的路上会抵达终点嘛' },
+        { file: 'niagara-overlook',    title: '我会一直一直一直喜欢你' },
+        { file: 'niagara-fort-dusk',   title: '让我安静的带在你旁边吧 永远' },
         { file: 'blossom-closeup',    title: { zh: '樱花', en: 'Cherry blossoms' } },
         { file: 'blossom-lamp',       title: { zh: '樱花', en: 'Cherry blossoms' } }
       ]
