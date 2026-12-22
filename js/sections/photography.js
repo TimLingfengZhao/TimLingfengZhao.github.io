@@ -1,4 +1,4 @@
-/* Photography：按地点分组的瀑布流照片墙 + 灯箱 */
+/* Photography：瀑布流照片墙 + 灯箱 */
 Site.register({
   id: 'photography',
   wide: true,
@@ -11,19 +11,10 @@ Site.register({
   },
 
   render: function (d, site) {
-    var albums = d.albums || [{ photos: d.photos || [] }];
-    var nav = albums.length > 1 ? '<nav class="album-nav">' + albums.map(function (a) {
-      return '<a href="#album-' + a.id + '" data-album="' + a.id + '">' + site.t(a.place) + '<span>' + a.photos.length + '</span></a>';
-    }).join('') + '</nav>' : '';
-    return nav + albums.map(function (a) {
-      var place = site.t(a.place) || '', note = site.t(a.note) || '';
-      var head = place ? '<header class="album__head"><h3 class="album__place">' + place + '</h3>' +
-        (note ? '<span class="album__note">' + note + '</span>' : '') + '<span class="album__count">' + a.photos.length + '</span></header>' : '';
-      return '<section class="album" id="album-' + (a.id || '') + '">' + head + '<div class="gallery">' + a.photos.map(function (p) {
-        var title = site.t(p.title);
-        return '<a href="' + site.photo(p.file) + '" data-title="' + title + '" data-place="' + place + '"><img loading="lazy" src="' + site.photo(p.file, 'thumb') + '" alt="' + title + '"></a>';
-      }).join('') + '</div></section>';
-    }).join('');
+    return '<div class="gallery">' + d.photos.map(function (p) {
+      var title = site.t(p.title);
+      return '<a href="' + site.photo(p.file) + '" data-title="' + title + '"><img loading="lazy" src="' + site.photo(p.file, 'thumb') + '" alt="' + title + '"></a>';
+    }).join('') + '</div>';
   },
 
   init: function (el, d, site) {
@@ -40,8 +31,7 @@ Site.register({
       var src = items[idx].getAttribute('href'), pre = new Image();
       pre.onload = function () { img.src = src; img.style.opacity = 1; };
       pre.src = src;
-      var a = items[idx], place = a.dataset.place, title = a.dataset.title;
-      cap.textContent = (place ? place + '  ·  ' : '') + (title && place.indexOf(title) === -1 ? title + '  ·  ' : '') + (idx + 1) + ' / ' + items.length;
+      cap.textContent = items[idx].dataset.title + '  ·  ' + (idx + 1) + ' / ' + items.length;
     }
     function close() { lb.classList.remove('is-open'); document.body.style.overflow = ''; }
     items.forEach(function (a, i) {
@@ -58,13 +48,5 @@ Site.register({
       if (e.key === 'ArrowRight') show(idx + 1);
     };
     document.addEventListener('keydown', this._onKey);
-
-    site.$$('.album-nav a', el).forEach(function (a) {
-      a.addEventListener('click', function (e) {
-        e.preventDefault();
-        var t = document.getElementById('album-' + a.dataset.album);
-        if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 80, behavior: 'smooth' });
-      });
-    });
   }
 });
